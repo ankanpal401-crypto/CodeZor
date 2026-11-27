@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import Editor from "@monaco-editor/react";
+import API_URL from "../api";
 import {
   Code2,
   Play,
@@ -233,7 +234,7 @@ function ProblemDetails() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5001/api/run",
+        `${API_URL}/api/run`,
         {
           method: "POST",
           headers: {
@@ -344,7 +345,7 @@ function ProblemDetails() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5001/api/submit",
+        `${API_URL}/api/submit`,
         {
           method: "POST",
           headers: {

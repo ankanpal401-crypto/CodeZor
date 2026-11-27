@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Code2, Mail, Lock, User } from "lucide-react";
+import API_URL from "../api";
 
 function Register() {
   const navigate = useNavigate();
@@ -28,7 +29,7 @@ function Register() {
       setLoading(true);
 
       const response = await fetch(
-        "http://127.0.0.1:5001/api/register",
+        `${API_URL}/api/register`,
         {
           method: "POST",
           headers: {

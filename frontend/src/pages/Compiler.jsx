@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Editor from "@monaco-editor/react";
 import { Play, Code2 } from "lucide-react";
+import API_URL from "../api";
 
 function Compiler() {
     const [language, setLanguage] = useState("javascript");
@@ -62,7 +63,7 @@ int main() {
 
         try {
             const response = await fetch(
-                "http://127.0.0.1:5001/api/run",
+                `${API_URL}/api/run`,
                 {
                     method: "POST",
                     headers: {

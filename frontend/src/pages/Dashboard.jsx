@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import API_URL from "../api";
 
 function Dashboard() {
   const [stats, setStats] = useState({
@@ -17,7 +18,7 @@ function Dashboard() {
         setError("");
 
         const response = await fetch(
-          "http://127.0.0.1:5001/api/dashboard"
+          `${API_URL}/api/dashboard`
         );
 
         const data = await response.json();

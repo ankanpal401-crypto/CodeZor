@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { Code2, Eye, EyeOff, Lock, Mail } from "lucide-react";
+import API_URL from "../api";
 
 function Login() {
   const navigate = useNavigate();
@@ -22,7 +23,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://127.0.0.1:5001/api/login",
+        `${API_URL}/api/login`,
         {
           method: "POST",
           headers: {
